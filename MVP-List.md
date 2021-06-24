@@ -26,19 +26,19 @@
     - Users can CRUD (Create, Read, Update, or Delete)
 
 ## 4. Text Channel
-* ### Estimated Time: 3 days
+* ### Estimated Time: 2.5 days
     - Related to name and messages
     - Users can CRUD (Create, Read, Update, or Delete)
     - Text Channel messages CRUD in real-time
 
 ## 5. Private Direct Messaging Channel
-* ### Estimated Time: 2 days
+* ### Estimated Time: 1.5 days
     - Related to name, messages, and two users (in "group")
     - Affiliated users can CRUD (Create, Read, Update, or Delete)
     - Direct Messaging Channel messages CRUD in real-time
 
 ## 6. Voice Channel
-* ### Estimated Time: 2 days
+* ### Estimated Time: 3 days
     - Related to name
     - Users can CRUD (Create, Read, Update, or Delete)
     - Voice Channel CRUD and VoIP in real-time
