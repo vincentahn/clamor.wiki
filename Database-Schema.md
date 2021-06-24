@@ -25,7 +25,7 @@
 | updated_at (timestamps)  | datetime  | not null |
 * server_pic will need to be ensured
 
-## text channel
+## txt_ch (text channel)
 
 | Column Name  | Data Type | Additional Properties |
 | ------------- | ------------- | ------------- |
@@ -35,7 +35,7 @@
 | created_at (timestamps)  | datetime  | not null |
 | updated_at (timestamps)  | datetime  | not null |
 
-## text channel message
+## txt_ch_msg (text channel message)
 
 | Column Name  | Data Type | Additional Properties |
 | ------------- | ------------- | ------------- |
@@ -45,9 +45,9 @@
 | author_id  | integer  | not null, indexed, foreign_key |
 | created_at (timestamps)  | datetime  | not null |
 | updated_at (timestamps)  | datetime  | not null |
-* channel_id references text channel id
+* channel_id references txt_channel.id
 
-## dm (direct messaging) channel
+## dm_ch (direct messaging channel)
 
 | Column Name  | Data Type | Additional Properties |
 | ------------- | ------------- | ------------- |
@@ -57,7 +57,7 @@
 | created_at (timestamps)  | datetime  | not null |
 | updated_at (timestamps)  | datetime  | not null |
 
-## direct message
+## dm
 
 | Column Name  | Data Type | Additional Properties |
 | ------------- | ------------- | ------------- |
@@ -67,9 +67,9 @@
 | author_id  | integer  | not null, indexed, foreign_key |
 | created_at (timestamps)  | datetime  | not null |
 | updated_at (timestamps)  | datetime  | not null |
-* channel_id references dm channel id
+* channel_id references dm_ch.id
 
-## voice channel
+## vo_ch (voice over channel)
 
 | Column Name  | Data Type | Additional Properties |
 | ------------- | ------------- | ------------- |
