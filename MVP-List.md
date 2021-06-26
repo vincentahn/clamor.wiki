@@ -40,7 +40,7 @@
 * ### Estimated Time: 0.5 days
     - Hope to be updated as features are implemented
 
-BONUS
+# BONUS
 ## 8. Voice Channel
 * ### Estimated Time: 3 days (1 day to try to implement)
     - Users can CRUD (Create, Read, Update, or Delete)
