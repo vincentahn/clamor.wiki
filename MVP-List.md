@@ -10,39 +10,38 @@
 * ### Splash
     - Only accessed if not logged in
     - Options
-        - Guest Sign-In
+        - Demo Sign-In
         - User Sign-Up
         - User Sign-In
 * ### User
     - Sign In capability
-    - Related to name, randomly generated tag, and profile pic
+    - Username will have randomly generated tag
+
 * ### Guest
-    - Related to name, randomly generated tag, and profile pic
-    - Guest will have full access to site except Direct Messaging
+    - Seeded User that can be signed into (with demo login button)
 
 ## 3. Server
 * ### Estimated Time: 1 day
-    - Related to name, channels (later implemented), server pic, and founder (user who created said server)
     - Users can CRUD (Create, Read, Update, or Delete)
 
 ## 4. Text Channel
 * ### Estimated Time: 2.5 days
-    - Related to name and messages
     - Users can CRUD (Create, Read, Update, or Delete)
-    - Text Channel messages CRUD in real-time
 
 ## 5. Private Direct Messaging Channel
 * ### Estimated Time: 1.5 days
-    - Related to name, messages, and two users (in "group")
     - Affiliated users can CRUD (Create, Read, Update, or Delete)
-    - Direct Messaging Channel messages CRUD in real-time
 
-## 6. Voice Channel
-* ### Estimated Time: 3 days
-    - Related to name
-    - Users can CRUD (Create, Read, Update, or Delete)
-    - Voice Channel CRUD and VoIP in real-time
+## 6. Real-Time Messaging
+* ### Estimated Time: 2 days
+    - Including websockets so text channel and private direct messaging channel CRUD in real time
 
 ## 7. README
 * ### Estimated Time: 0.5 days
     - Hope to be updated as features are implemented
+
+BONUS
+## 8. Voice Channel
+* ### Estimated Time: 3 days (1 day to try to implement)
+    - Users can CRUD (Create, Read, Update, or Delete)
+    - Voice Channel CRUD and VoIP in real-time
