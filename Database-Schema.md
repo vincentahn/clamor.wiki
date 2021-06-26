@@ -76,5 +76,6 @@
 | id  | integer  | not null, primary key |
 | name  | string  | not null, indexed |
 | server_id  | integer  | not null, indexed, foreign_key |
+| user_ids  | integer  | not null, array, foreign_key |
 | created_at (timestamps)  | datetime  | not null |
 | updated_at (timestamps)  | datetime  | not null |
