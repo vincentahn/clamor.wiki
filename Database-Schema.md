@@ -69,6 +69,8 @@
 | updated_at (timestamps)  | datetime  | not null |
 * channel_id references dm_ch.id
 
+# Bonus
+
 ## vo_ch (voice over channel)
 
 | Column Name  | Data Type | Additional Properties |
