@@ -84,14 +84,6 @@
         username: "answer",
         profile_pic: {hex varbinary image data}
       }      
-    },
-    voiceOverChannels: {
-      1: {
-        id: 1,
-        name: "gaming",
-        server_id: 1,
-        user_ids: [1, 42]
-      }      
     }
   },
   errors: {
@@ -104,5 +96,23 @@
   session: {
     currentUserId: 42
   }
+}
+```
+
+# Bonus
+```
+{
+  entities: {
+    ...,
+    voiceOverChannels: {
+      1: {
+        id: 1,
+        name: "gaming",
+        server_id: 1,
+        user_ids: [1, 42]
+      }      
+    }
+  },
+  ...
 }
 ```
