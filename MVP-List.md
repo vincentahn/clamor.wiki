@@ -17,7 +17,7 @@
     - Sign In capability
     - Username will have randomly generated tag
 
-* ### Guest
+* ### Demo
     - Seeded User that can be signed into (with demo login button)
 
 ## 3. Server
