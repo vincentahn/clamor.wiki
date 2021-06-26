@@ -7,7 +7,7 @@
       1: {
         id: 1,
         name: "Secret Chat",
-        user_ids: [1, 42]
+        user_ids: [2, 42]
       }
     },
     directMessages: {
@@ -22,7 +22,7 @@
       1: {
         id: 1,
         name: "OG",
-        founder_id: 1,
+        founder_id: 2,
         server_pic: {hex varbinary image data}
       },
       17: {
@@ -64,7 +64,7 @@
         id: 1,
         body: "Getting copyright striked...",
         channel_id: 3,
-        author_id: 1
+        author_id: 2
       },
       2: {
         id: 2,
@@ -76,6 +76,11 @@
     users: {
       1: {
         id: 1,
+        username: "demo",
+        profile_pic: {default randomly picked hex varbinary image data}
+      },
+      2: {
+        id: 2,
         username: "founder",
         profile_pic: {hex varbinary image data}
       },
