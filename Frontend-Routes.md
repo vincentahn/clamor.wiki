@@ -5,6 +5,7 @@
     * Logged in:
         * `ServerIndex`
             * `ServerIndexItem`
+            * `ServerForm`
         * `UserSettings`
 * `/login`
     * `Splash`
@@ -15,14 +16,35 @@
 * `/servers/:serverId`
     * `ServerIndex`
         * `ServerIndexItem`
+        * `ServerForm`
     * `ChannelIndex`
         * `ChannelIndexItem`
+        * `ChannelForm`
     * `UserSettings`
 * `/servers/:serverId/channels/:channelId`
     * `ServerIndex`
         * `ServerIndexItem`
+        * `ServerForm`
     * `ChannelIndex`
         * `ChannelIndexItem`
+        * `ChannelForm`
+    * `MessageIndex`
+        * `MessageIndexItem`
+    * `MessageForm`
+    * `UserSettings`
+* `/private`
+    * `ServerIndex`
+        * `ServerIndexItem`
+        * `ServerForm`
+    * `UserIndex`
+        * `UserIndexItem`
+    * `UserSettings`
+* `/private/:channelId`
+    * `ServerIndex`
+        * `ServerIndexItem`
+        * `ServerForm`
+    * `UserIndex`
+        * `UserIndexItem`
     * `MessageIndex`
         * `MessageIndexItem`
     * `MessageForm`
