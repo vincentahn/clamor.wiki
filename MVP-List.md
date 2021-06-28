@@ -30,7 +30,7 @@
 
 ## 5. Private Direct Messaging Channel
 * ### Estimated Time: 1.5 days
-    - Affiliated users can CRUD (Create, Read, Update, or Delete)
+    - Affiliated users can CRU (Create, Read, or Update)
 
 ## 6. Real-Time Messaging
 * ### Estimated Time: 3 days
