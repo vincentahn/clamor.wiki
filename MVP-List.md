@@ -33,7 +33,7 @@
     - Affiliated users can CRUD (Create, Read, Update, or Delete)
 
 ## 6. Real-Time Messaging
-* ### Estimated Time: 2 days
+* ### Estimated Time: 3 days
     - Including websockets so text channel and private direct messaging channel CRUD in real time
 
 ## 7. README
@@ -42,6 +42,6 @@
 
 # BONUS
 ## 8. Voice Channel
-* ### Estimated Time: 3 days (1 day to try to implement)
+* ### Estimated Time: 3 days
     - Users can CRUD (Create, Read, Update, or Delete)
     - Voice Channel CRUD and VoIP in real-time
