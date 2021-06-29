@@ -20,6 +20,7 @@
 | id  | integer  | not null, primary key |
 | name  | string  | not null, indexed |
 | founder_id  | integer  | not null, indexed, foreign_key |
+| user_ids  | integer  | not null, array: true, foreign_key |
 | server_pic  | varbinary  | not null |
 | created_at (timestamps)  | datetime  | not null |
 | updated_at (timestamps)  | datetime  | not null |
