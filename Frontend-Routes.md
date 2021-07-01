@@ -12,7 +12,7 @@
         * `LoginForm`
 * `/signup`
     * `Splash`
-        * `LoginForm`
+        * `SignupForm`
 * `/servers/:serverId`
     * `ServerIndex`
         * `ServerIndexItem`
@@ -21,7 +21,7 @@
         * `ChannelIndexItem`
         * `ChannelForm`
     * `UserSettings`
-* `/servers/:serverId/channels/:channelId`
+* `/channels/:serverId/:channelId`
     * `ServerIndex`
         * `ServerIndexItem`
         * `ServerForm`
@@ -31,13 +31,6 @@
     * `MessageIndex`
         * `MessageIndexItem`
     * `MessageForm`
-    * `UserSettings`
-* `/private`
-    * `ServerIndex`
-        * `ServerIndexItem`
-        * `ServerForm`
-    * `UserIndex`
-        * `UserIndexItem`
     * `UserSettings`
 * `/private/:channelId`
     * `ServerIndex`
