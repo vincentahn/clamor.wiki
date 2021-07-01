@@ -27,7 +27,7 @@
 
 #### `textMessages`
 * `GET /api/text_messages` - returns text channel's message information for `MessageIndex`
-* `POST /api/text_messages/:message_id` - post text message on text channel
+* `POST /api/text_messages/` - post text message on text channel
 * `PATCH /api/text_messages/:message_id` - edits text message on text channel
 * `DELETE /api/text_messages/:message_id` - deletes text message on text channel
 
@@ -37,6 +37,6 @@
 
 #### `privateMessages`
 * `GET /api/private_messages` - returns private channel's message information for `MessageIndex`
-* `POST /api/private_messages/:message_id` - post private message
+* `POST /api/private_messages/` - post private message
 * `PATCH /api/private_messages/:message_id` - edits private message
 * `DELETE /api/private_messages/:message_id` - deletes private message
