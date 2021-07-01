@@ -15,7 +15,6 @@
         - User Sign-In
 * ### User
     - Sign In capability
-    - Username will have randomly generated tag
 
 * ### Demo
     - Seeded User that can be signed into (with demo login button)
