@@ -3,91 +3,92 @@
 ```
 {
   entities: {
-    directMessageChannels: {
+    messages: {
+      1: {
+        id: 1,
+        body: "Getting copyright striked...",
+        author_id: 2
+      },
+      2: {
+        id: 2,
+        body: "That really sucks bro...",
+        author_id: 42
+      },
+      3: {
+        id: 3,
+        body: "I think discord is better...",
+        author_id: 42
+      }
+    },
+    privateChannels: {
       1: {
         id: 1,
         name: "Secret Chat",
-        user_ids: [2, 42]
-      }
-    },
-    directMessages: {
-      1: {
-        id: 1,
-        body: "I think discord is better...",
-        channel_id: 1,
-        author_id: 42
+        message_ids: [1]
       }
     },
     servers: {
       1: {
         id: 1,
         name: "OG",
-        founder_id: 2,
-        server_pic: {hex varbinary image data}
+        profile_url: {some link},
+        channel_ids: [1, 2, 3]
       },
       17: {
         id: 17,
         name: "Galaxy Brain",
-        founder_id: 42,
-        server_pic: {hext varbinary image data}
+        profile_url: {some link},
+        channel_ids: [51, 52]
       }
     },
     textChannels: {
       1: {
         id: 1,
         name: "general",
-        server_id: 1
+        message_ids: []
       },
       2: {
         id: 2,
         name: "memes",
-        server_id: 1
+        message_ids: []
       },
       3: {
         id: 3,
         name: "announcements",
-        server_id: 1
+        message_ids: [1, 2]
       },
       51: {
         id: 51,
         name: "general",
-        server_id: 17
+        message_ids: []
       },
       52: {
         id: 52,
         name: "announcements",
-        server_id: 17
+        message_ids: []
       }
     },
-    textChannelMessage: {
-      1: {
-        id: 1,
-        body: "Getting copyright striked...",
-        channel_id: 3,
-        author_id: 2
-      },
-      2: {
-        id: 2,
-        body: "That really sucks bro...",
-        channel_id: 3,
-        author_id: 42
-      }
-    }
     users: {
       1: {
         id: 1,
         username: "demo",
-        profile_pic: {default randomly picked hex varbinary image data}
+        email: {some email},
+        birthday: {some birthday in date format},
+        profile_url: {some link}
       },
       2: {
         id: 2,
         username: "founder",
-        profile_pic: {hex varbinary image data}
+        email: {some email},
+        birthday: {some birthday in date format},
+        profile_url: {some link}
       },
       42: {
-        id: 1,
+        id: 42,
         username: "answer",
-        profile_pic: {hex varbinary image data}
+        email: {some email},
+        birthday: {some birthday in date format},
+        profile_url: {some link}
       }      
     }
   },
@@ -108,12 +109,21 @@
 ```
 {
   entities: {
+    servers: {
+      1: {
+        id: 1,
+        name: "OG",
+        profile_url: {some link},
+        channel_ids: [1, 2, 3],
+        voice_channel_ids: [1]
+      },
+      ...,
+    },
     ...,
     voiceOverChannels: {
       1: {
         id: 1,
         name: "gaming",
-        server_id: 1,
         user_ids: [1, 42]
       }      
     }
