@@ -5,17 +5,22 @@
 ### API Endpoints
 #### `users`
 * `GET /api/users` - returns user information for `UserIndex`
+    * Retrieves users, servers, text_channels, messages, private_channels, and session.current_user information to save in store state
 * `POST /api/users` - sign up
+    * Frontend sends username, email, password and birthday
+
 * `PATCH /api/users/:id` - edits user information
 * `DELETE /api/users/:id` - deletes user
 
 #### `session`
 * `POST /api/session` - log in
+    * Sends email and password
 * `DELETE /api/session` - log out
 
 #### `servers`
-* `GET /api/servers` - returns servers information for `ServerIndex`
 * `POST /api/servers` - create server
+    * Frontend sends name and profile_pic
+
 * `PATCH /api/servers/:id` - edits server
 * `DELETE /api/servers/:id` - deletes server
 
