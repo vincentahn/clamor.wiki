@@ -8,9 +8,10 @@
     * Retrieves users, servers, text_channels, messages, private_channels, and session.current_user information to save in store state
 * `POST /api/users` - sign up
     * Frontend sends username, email, password and birthday
-
 * `PATCH /api/users/:id` - edits user information
+    * Frontend sends username, email, password, and birthday
 * `DELETE /api/users/:id` - deletes user
+    * Frontend sends email and password
 
 #### `session`
 * `POST /api/session` - log in
