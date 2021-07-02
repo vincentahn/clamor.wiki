@@ -24,6 +24,7 @@
       1: {
         id: 1,
         name: "Secret Chat",
+        profile_url: {some link},
         message_ids: [1]
       }
     },
