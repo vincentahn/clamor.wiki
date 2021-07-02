@@ -21,28 +21,31 @@
 #### `servers`
 * `POST /api/servers` - create server
     * Frontend sends name and profile_pic
-
+    * Backend verifies that current_user is founder
 * `PATCH /api/servers/:id` - edits server
+    * Frontend sends name or profile_pic
+    * Backend verifies that current_user is founder
 * `DELETE /api/servers/:id` - deletes server
+    * Backend verifies that current_user is founder
 
 #### `textChannels`
-* `GET /api/text_channels` - returns text channels information for `ChannelIndex`
 * `POST /api/text_channels` - create text channel within server
+    * Frontend sends name
 * `PATCH /api/text_channels/:channel_id` - edits text channel within server
+    * Frontend sends name
 * `DELETE /api/text_channels/:channel_id` - deletes text channel within server
 
-#### `textMessages`
-* `GET /api/text_messages` - returns text channel's message information for `MessageIndex`
-* `POST /api/text_messages` - post text message on text channel
-* `PATCH /api/text_messages/:message_id` - edits text message on text channel
-* `DELETE /api/text_messages/:message_id` - deletes text message on text channel
-
 #### `privateChannels`
-* `GET /api/private_channels` - receives user and other user id to access private channel
 * `PATCH /api/private_channels/:channel_id` - edits private channel
+    * Frontend sends name
+* Will likely later include PATCH and DELETE (when adding private group functionality)
 
-#### `privateMessages`
-* `GET /api/private_messages` - returns private channel's message information for `MessageIndex`
-* `POST /api/private_messages` - post private message
-* `PATCH /api/private_messages/:message_id` - edits private message
-* `DELETE /api/private_messages/:message_id` - deletes private message
+#### `messages`
+* `POST /api/messages` - post text message on text channel
+    * Frontend sends body
+    * Backend saves author_id, created_at, and updated_at
+* `PATCH /api/messages/:message_id` - edits text message on text channel
+    * Frontend sends body
+    * Backend verifies that current_user is author
+* `DELETE /api/messages/:message_id` - deletes text message on text channel
+    * Backend verifies that current_user is author
