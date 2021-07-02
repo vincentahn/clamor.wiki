@@ -7,17 +7,23 @@
       1: {
         id: 1,
         body: "Getting copyright striked...",
-        author_id: 2
+        author_id: 2,
+        created_at: 2020-01-02 13:36:22.459149334 +0000, 
+        updated_at: 2020-01-02 13:36:22.459149334 +0000
       },
       2: {
         id: 2,
         body: "That really sucks bro...",
-        author_id: 42
+        author_id: 42,
+        created_at: 2020-01-02 15:53:22.459149334 +0000, 
+        updated_at: 2020-01-02 15:53:22.459149334 +0000
       },
       3: {
         id: 3,
         body: "I think discord is better...",
-        author_id: 42
+        author_id: 42,
+        created_at: 2020-02-28 13:36:22.459149334 +0000, 
+        updated_at: 2020-02-28 13:36:22.459149334 +0000
       }
     },
     privateChannels: {
