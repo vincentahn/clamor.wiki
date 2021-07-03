@@ -27,13 +27,13 @@
 * ### Estimated Time: 2.5 days
     - Users can CRUD (Create, Read, Update, or Delete)
 
-## 5. Private Direct Messaging Channel
-* ### Estimated Time: 1.5 days
-    - Affiliated users can RU (Read or Update)
-
-## 6. Real-Time Messaging
+## 5. Real-Time Messaging
 * ### Estimated Time: 3 days
     - Including websockets so text channel and private direct messaging channel CRUD in real time
+
+## 6. Private Direct Messaging Channel
+* ### Estimated Time: 1.5 days
+    - Affiliated users can CRU (Create, Read or Update)
 
 ## 7. README
 * ### Estimated Time: 0.5 days
