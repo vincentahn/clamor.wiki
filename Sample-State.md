@@ -31,7 +31,8 @@
         id: 1,
         name: "Secret Chat",
         profile_url: {some link},
-        message_ids: [1]
+        message_ids: [1],
+        user_ids: [2, 42]
       }
     },
     servers: {
@@ -39,13 +40,15 @@
         id: 1,
         name: "OG",
         profile_url: {some link},
-        channel_ids: [1, 2, 3]
+        channel_ids: [1, 2, 3],
+        user_ids: [2, 42]
       },
       17: {
         id: 17,
         name: "Galaxy Brain",
         profile_url: {some link},
-        channel_ids: [51, 52]
+        channel_ids: [51, 52],
+        user_ids: [2, 42]
       }
     },
     textChannels: {
