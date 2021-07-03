@@ -28,6 +28,14 @@
 * `DELETE /api/servers/:id` - deletes server
     * Backend verifies that current_user is founder
 
+#### `serverMemberships`
+* `POST /api/server_memberships` - subscribe to server
+    * Frontend sends server_id
+    * Backend uses current_user information and sent server information to create membership in table
+* `DELETE /api/server_memberships/:id` - unsubscribe to server
+    * Frontend sends server_id
+    * Backend uses current_user information and sent server information to delete membership in table
+
 #### `textChannels`
 * `POST /api/text_channels` - create text channel within server
     * Frontend sends name
