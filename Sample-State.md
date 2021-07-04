@@ -82,22 +82,11 @@
       1: {
         id: 1,
         username: "demo",
-        email: {some email},
-        birthday: {some birthday in date format},
         profile_url: {some link}
       },
       2: {
         id: 2,
         username: "founder",
-        email: {some email},
-        birthday: {some birthday in date format},
-        profile_url: {some link}
-      },
-      42: {
-        id: 42,
-        username: "answer",
-        email: {some email},
-        birthday: {some birthday in date format},
         profile_url: {some link}
       }      
     }
@@ -110,7 +99,11 @@
     voiceOverChannelErrors: ["Could not join voice channel"],
   },
   session: {
-    currentUserId: 42
+    currentUserId: 42,
+    username: "answer",
+    email: {some email},
+    birthday: {some birthday in date format},
+    profile_url: {some link}
   }
 }
 ```
