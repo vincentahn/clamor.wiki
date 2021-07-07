@@ -13,8 +13,6 @@
     * **Backend** returns:
         * **current user** information: 
             * **currentuserId**, **username**, **email**, **birthday**, **profile_url**
-        * **current user** abbreviated server information: 
-            * **server_id**, **name**, **profile_url**
 * `PATCH /api/users/:id` - edits user information
     * **Frontend** sends:
         * **username, email, password, birthday**
@@ -35,8 +33,7 @@
     * **Frontend** sends: 
         * **server_id** as **:id**, **currentUserId**
     * **Backend** returns:
-        * current user information: 
-            * **currentuserId, username, email, birthday, profile_url**
+        * server information
 * `POST /api/servers` - create server
     * **Frontend** sends: 
         * **name, profile_pic**
