@@ -43,6 +43,10 @@ has_many :messages,
   foreign_key: :author_id,
   class_name: 'Message'
 ```
+* has `profile_photo`
+```
+has_one_attached :profile_photo
+```
 
 ## server_memberships
 
@@ -101,6 +105,10 @@ has_many :members,
 has_many :text_channels,
   foreign_key: :server_id,
   class_name: 'TextChannel'
+```
+* has `server_photo`
+```
+has_one_attached :server_photo
 ```
 
 ## text_channels
@@ -174,6 +182,10 @@ has_many :users
 ```
 has_many :messages,
   as: :typeable
+```
+* has `channel_photo`
+```
+has_one_attached :channel_photo
 ```
 
 ## messages
