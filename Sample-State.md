@@ -104,6 +104,9 @@
     email: {some email},
     birthday: {some birthday in date format},
     profile_url: {some link}
+  },
+  ui: {
+    modal: 'openUserForm'
   }
 }
 ```
