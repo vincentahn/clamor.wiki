@@ -36,11 +36,11 @@
         * server information
 * `POST /api/servers` - create server
     * **Frontend** sends: 
-        * **name, profile_pic**
+        * **name, server_photo**
     * **Backend** verifies that current_user is founder
 * `PATCH /api/servers/:id` - edits server
     * **Frontend** sends: 
-        * **name** or **profile_pic**
+        * **name** or **server_photo**
     * **Backend** verifies that current_user is founder
 * `DELETE /api/servers/:id` - deletes server
     * **Backend** verifies that current_user is founder
