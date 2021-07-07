@@ -49,11 +49,13 @@
 * `POST /api/server_memberships` - subscribe to server
     * **Frontend** sends 
         * **server_id**
-    * Backend uses current_user information and sent server information to create membership in table
+    * **Backend** uses current_user information and sent server information to create membership in table
+    * **Backend** returns server information
+        * **name, server_photo**
 * `DELETE /api/server_memberships/:id` - unsubscribe to server
     * **Frontend** sends 
         * **server_id**
-    * Backend uses current_user information and sent server information to delete membership in table
+    * **Backend** uses current_user information and sent server information to delete membership in table
 
 #### `textChannels`
 * `POST /api/text_channels` - create text channel within server
