@@ -25,7 +25,7 @@ has_many :server_memberships,
 
 has_many :servers,
   through: :server_memberships,
-  source: :servers
+  source: :server
 ```
 * references `private_channels` indirectly
 ```
@@ -35,7 +35,7 @@ has_many :private_memberships,
 
 has_many :private_channels,
   through: :private_memberships,
-  source: :channels
+  source: :channel
 ```
 * referenced by `messages`
 ```
@@ -61,13 +61,13 @@ has_one_attached :profile_photo
 ### Associations
 * `user_id` references `users`
 ```
-belongs_to :users,
+belongs_to :user,
   foreign_key: :user_id,
   class_name: 'User'
 ```
 * `server_id` references `servers`
 ```
-belongs_to :servers,
+belongs_to :server,
   foreign_key: :server_id,
   class_name: 'Server'
 ```
@@ -98,7 +98,7 @@ has_many :server_memberships,
 
 has_many :members,
   through: :server_memberships,
-  source: :users
+  source: :user
 ```
 * referenced by `text_channels`
 ```
@@ -147,13 +147,13 @@ has_many :messages,
 ### Associations
 * `user_id` references `users`
 ```
-belongs_to :users,
+belongs_to :user,
   foreign_key: :user_id,
   class_name: 'User'
 ```
 * `channel_id` references `private_channels`
 ```
-belongs_to :channels,
+belongs_to :channel,
   foreign_key: :channel_id,
   class_name: 'PrivateChannel'
 ```
@@ -176,7 +176,7 @@ has_many :private_memberships,
 
 has_many :users
   through: :private_memberships,
-  source: :users
+  source: :user
 ```
 * referenced by `messages` through polymorphic association with `typeable`
 ```
@@ -244,7 +244,7 @@ has_one :voice_channel,
 ### Associations
 * `user_id` references `users`
 ```
-belongs_to :users,
+belongs_to :user,
   foreign_key: :user_id,
   class_name: 'User'
 ```
@@ -281,5 +281,5 @@ has_many :voice_channel_memberships,
 
 has_many :users,
   through: :voice_channel_memberships,
-  source: :users
+  source: :user
 ```
